@@ -41,6 +41,8 @@ body {
     /* font-family: 'Roboto-Bold', sans-serif; */
     background-color: #F7FAFC;
     color: #2D3748;
+    height: 100%;
+    margin: 0;
 }
 
 .container {
@@ -48,6 +50,8 @@ body {
     display: grid;
     grid-template-columns: 20% 54% 26%;
     grid-template-rows: 135px 1fr 1fr;
+    height: 100vh;
+    overflow: hidden;
 }
 
 .side-nav {
@@ -241,4 +245,69 @@ li svg {
 }
 
 
+
+/* main content section */
+
+.main-content {
+    font-family: 'Roboto-regular', sans-serif;
+    padding: 0px;
+    overflow-y: auto;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 16px;
+    padding: 20px;
+    padding-top: 0px;
+}
+
+.main-content>h2 {
+    font-family: 'Roboto-Bold', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 21px 0px 8px 20px;
+}
+
+.project-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    border-left: 8px solid #3A3A3A;
+    font-size: 12px;
+    padding: 16px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.action-icons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    justify-content: flex-end;
+    margin-top: 28px;
+}
+
+.project-card .action-icons svg {
+    width: 24px;
+    height: 24px;
+    fill: #333333;
+}
+
+.project-card a {
+    text-decoration: none;
+    color: #333333;
+}
+
+.project-card a>h3 {
+    color: #000000;
+    font-family: 'Roboto-Bold', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.project-card a :hover {
+    text-decoration: underline;
+}
 
