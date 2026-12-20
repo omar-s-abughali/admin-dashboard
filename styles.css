@@ -54,10 +54,11 @@ body {
     overflow: hidden;
 }
 
+/* laying out the sections */
 .side-nav {
     grid-column: 1 / 2;
     grid-row: 1 / 4;
-    background-color: #1992D4;
+    background-color: #3A3A3A;
     padding: 20px;
     background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
         url("/images/Monochrome-Misty-Smoke-Clouds.png");
@@ -87,25 +88,27 @@ body {
     overflow-y: auto;
 }
 
-.announcements {
-    padding: 20px;
-}
 
-.trending {
-    background-color: #E2E8F0;
-    padding: 20px;
+/* side nav  */
+
+.side-nav {
+    display: grid;
+    grid-template-rows: 64px auto;
+    gap: 24px;
 }
 
 .logo h1 {
     font-family: 'Roboto-Bold', sans-serif;
     color: #FFFFFF;
     font-size: 24px;
-    /* margin-bottom: 20px; */
 }
 
 .logo {
-    display: flex;
+    display: grid;
+    grid-template-columns: 32px auto;
+    grid-template-rows: 48px;
     align-items: center;
+    gap: 5px;
 }
 
 .logo svg {
@@ -114,7 +117,11 @@ body {
     fill: #FFFFFF;
     margin-right: 10px;
 }
-
+.side-nav ul {
+    padding: 0;
+    margin: 0;
+    height: 100px;
+}
 li svg {
     width: 18px;
     height: 18px;
@@ -132,16 +139,13 @@ li svg {
 
 .side-nav li {
     list-style: none;
-    display: flex;
-    gap: 5px;
+    display: grid;
+    grid-template-columns: 18px auto;
+    gap: 8px;
     margin-bottom: 16px;
 }
 
-.side-nav {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
+
 
 .side-nav-links {
     margin-left: 8px;
@@ -153,28 +157,31 @@ li svg {
     font-weight: bold;
     padding: 15px 32px;
     padding-right: 48px;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 16px;
     color: #000000;
 }
 
 .upper-header {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content;
     justify-content: space-between;
-    align-items: center;
 }
 
 .lower-header {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content;
     justify-content: space-between;
     align-items: center;
 }
 
 .search {
-    display: flex;
+    display: grid;
+    /* align-items: center; */
+    grid-template-columns: 1fr max-content;
     align-items: center;
-    gap: 8px;
+    /* gap: 8px; */
 }
 
 .search .search-bar {
@@ -189,13 +196,15 @@ li svg {
 }
 
 .account {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
     align-items: center;
     gap: 12px;
 }
 
 .greeting {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content;
     align-items: center;
     gap: 8px;
 }
@@ -226,7 +235,9 @@ li svg {
 }
 
 .lower-header .actions {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
+    /* justify-content: space-between; */
     align-items: center;
     gap: 16px;
 }
@@ -284,10 +295,11 @@ li svg {
 }
 
 .action-icons {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
     gap: 8px;
     margin-top: 8px;
-    justify-content: flex-end;
+    justify-content: end;
     margin-top: 28px;
 }
 
@@ -318,6 +330,7 @@ li svg {
 
 .announcements {
     font-family: "Roboto", sans-serif;
+    padding: 20px;
 }
 
 .announcements>h2 {
@@ -335,9 +348,7 @@ li svg {
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
 }
 
-.announcement {
-    /* padding: 0 0 13px; */
-}
+
 
 .announcement+.announcement {
     margin-top: 12px;
@@ -367,6 +378,8 @@ li svg {
 /* trending section*/
 .trending {
     font-family: "Roboto", sans-serif;
+    background-color: #E2E8F0;
+    padding: 20px;
 }
 
 .trending>h2 {
@@ -384,13 +397,14 @@ li svg {
     border-radius: 7px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
     
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 16px;
 }
 
 .trend-row {
-    display: flex;
+    display: grid;
+    grid-template-columns: max-content 1fr;
     align-items: center;
     gap: 16px;
 }
